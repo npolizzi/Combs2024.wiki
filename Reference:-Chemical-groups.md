@@ -28,6 +28,6 @@ The ligand.txt format currently requires you to include both of the symmetry-rel
 
 To tell combs which atoms on your ligand are part of which chemical groups, you can use the ligand.txt. Instructions for formatting this file can be found at [Reference: ligand.txt specification](./Reference:-ligand.txt-specification).
 
-Ben has created an [easy-to-use tool](https://github.com/polizzilab/graph-search-ligand-approximation) to automatically generate ligand.txt files for a ligand. It matches the atom connectivity graph of the ligand to each of the chemical groups and determines which ligand atoms correspond to which chemical group atoms. The tool is well-documented and thoroughly tested. Try it out!
+Ben has created an [easy-to-use tool](https://github.com/polizzilab/graph-search-ligand-approximation) to automatically generate ligand.txt files for a ligand. It matches the atom connectivity graph of the ligand to each of the chemical groups and determines which ligand atoms correspond to which chemical group atoms. The tool is well-documented and thoroughly tested. Try it out! Please note that it doesn't necessarily catch everything, and it's outputs should be thoroughly examined!
 
 It is advisable to manually inspect the output from the graph matcher tool and add any necessary *artisinal touches* before proceeding with design.
